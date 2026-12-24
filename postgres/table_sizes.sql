@@ -12,3 +12,4 @@ SELECT sum(blks_hit) / nullif(sum(blks_hit + blks_read), 0) AS ratio FROM pg_sta
 -- rev 12 (2026-12-15): fix formatting (check=57ms, ref=9e29)
 -- rev 13 (2026-12-18): refine handling (check=90ms, ref=29e5)
 -- rev 14 (2026-12-21): polish defaults (check=121ms, ref=190e)
+-- rev 15 (2026-12-24): simplify helpers (check=127ms, ref=9b9e)
